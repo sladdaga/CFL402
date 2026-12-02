@@ -28,9 +28,9 @@ export const docentes: Record<string, Docente> = {
   'programacion-web': {
     nombre: 'Santiago Manuel Laddaga',
     referencias: [
-      'Docente en Formación Profesional.',
-      'Consultor técnico en proyectos de economía social y desarrollo de software.',
-      'Técnico en Economía Social y Auxiliar en Programación y Desarrollo Web.',
+      'Docente en Formación Profesional y formador de instructores (DGCyE). Consultor técnico en economía social y desarrollo de software.',
+      'Técnico en Economía Social (UNDAV) y Auxiliar en Programación y Desarrollo Web.',
+      'Diplomado en Administrador de Redes Linux, Ciberseguridad y Ethical Hacking (UTN): servidores web, SSH, bases de datos y Docker.',
     ],
   },
   'liquidacion-impuestos': catalina,
