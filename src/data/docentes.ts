@@ -19,8 +19,8 @@ const catalina: Docente = {
   nombre: 'Catalina Florencia de Arrieta',
   referencias: [
     'Contadora Pública y Licenciada en Administración de Empresas (UNMdP).',
-    'Profesora en Docencia Superior e instructora en Formación Profesional.',
-    'Instructora en el CFL N° 402 desde 2019, en cursos administrativos y contables.',
+    'Profesora en Docencia Superior (UTN) e instructora en Formación Profesional (DGCyE). Ejerce la profesión de forma independiente y es profesora de nivel secundario.',
+    'Instructora en el CFL N° 402 desde 2019: Liquidación de Impuestos, Administrativo, Auxiliar Contable, Administración de Microempresas y Operador de software de gestión administrativo-contable.',
   ],
 }
 
