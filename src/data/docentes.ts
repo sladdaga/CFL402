@@ -6,6 +6,7 @@
 //     referencias: ['Primera referencia.', 'Segunda referencia.'],
 //   },
 //
+// Las referencias son una presentación breve: 3 puntos cortos por docente (título principal, rol y vínculo con el centro).
 // Foto (opcional): guardarla en src/assets/docentes/<id-del-curso>.jpg (por ejemplo programacion-web.jpg).
 // Si un curso todavía no tiene docente cargado, la ventana muestra un aviso de que la información se publicará pronto.
 export interface Docente {
@@ -17,17 +18,21 @@ export interface Docente {
 const catalina: Docente = {
   nombre: 'Catalina Florencia de Arrieta',
   referencias: [
-    'Contadora Pública Nacional (UNMdP, Facultad de Cs. Económicas y Sociales).',
-    'Licenciada en Administración de Empresas (UNMdP, Facultad de Cs. Económicas y Sociales).',
-    'Profesora en Docencia Superior (UTN, Instituto Nacional Superior del Profesorado Técnico).',
-    'Instructora en Formación Profesional (DGCyE, Dirección Provincial de Educación Técnico Profesional).',
-    'Diplomatura en nuevos desafíos educativos y pastorales (Escuela Universitaria de Teología).',
-    'Instructora en el CFL N° 402 y Fundación UOCRA (Coronel Vidal) desde 2019: Liquidación de Impuestos, Administrativo, Auxiliar Contable, Operador de software de gestión administrativo-contable, Administración de Microempresas, Emprendedorismo e Informática para Administración y Gestión de Oficina.',
-    'Ejercicio de la profesión independiente y profesora de nivel secundario.',
+    'Contadora Pública y Licenciada en Administración de Empresas (UNMdP).',
+    'Profesora en Docencia Superior e instructora en Formación Profesional.',
+    'Instructora en el CFL N° 402 desde 2019, en cursos administrativos y contables.',
   ],
 }
 
 export const docentes: Record<string, Docente> = {
+  'programacion-web': {
+    nombre: 'Santiago Manuel Laddaga',
+    referencias: [
+      'Docente en Formación Profesional.',
+      'Consultor técnico en proyectos de economía social y desarrollo de software.',
+      'Técnico en Economía Social y Auxiliar en Programación y Desarrollo Web.',
+    ],
+  },
   'liquidacion-impuestos': catalina,
   'administracion-pymes': catalina,
 }
