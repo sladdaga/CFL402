@@ -33,6 +33,11 @@ export const docentes: Record<string, Docente> = {
       'Diplomado en Administrador de Redes Linux, Ciberseguridad y Ethical Hacking (UTN): servidores web, SSH, bases de datos y Docker.',
     ],
   },
+  // Referencias pendientes: completar con la formación y el rol de Fernando cuando se tengan.
+  'gasista-unifuncionales': {
+    nombre: 'Fernando Laurenti',
+    referencias: [],
+  },
   'liquidacion-impuestos': catalina,
   'administracion-pymes': catalina,
 }
