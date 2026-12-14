@@ -38,6 +38,11 @@ export const docentes: Record<string, Docente> = {
     nombre: 'Fernando Laurenti',
     referencias: [],
   },
+  // Referencias pendientes: completar con la formación y el rol de Manuel cuando se tengan.
+  'electricista-inmuebles': {
+    nombre: 'Manuel Bogarin',
+    referencias: [],
+  },
   'liquidacion-impuestos': catalina,
   'administracion-pymes': catalina,
 }
